@@ -1,0 +1,21 @@
+name: lightweight_agent_handover
+title: Lightweight Handover for a Free Tier Agent
+description: Prepare a small scoped handover package for a free tier external agent so the agent can open it and start work without spending its quota on background material.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-0fbb0e0d
+  - assistant-msg-ca31e8f0
+  - goal_c146e7adf342
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Free tier external agent handovers in the window show no quota exhaustion at package expansion or initial reading, and no full package is resent after such a report, with lightweight scoped packages used for the remaining survey scopes.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-10-31 a free tier recipient reported its quota reached at the ZIP expansion and memory reading stage for the full survey package, before work started, and the in-session fix was a Tottori scoped lightweight package of about 16KB of documents in about a 10KB ZIP, roughly one fiftieth of the full version (assistant-msg-0fbb0e0d). The unified orchestration for the survey then required the same content to be handed to each external agent separately (assistant-msg-ca31e8f0), so the same oversized package failure would recur for each remaining prefecture unless the sizing method is codified. This skill is distinct from large_survey_reconciliation, which reconciles counts and delegated reports before delivery, and from wide_research, which coordinates parallel research but does not limit handover size. It labels a first lightweight handover as untested until the recipient confirms opening and starting work, because the size reduction was verified while a completed free tier delivery from the lightweight package was not yet verified in the window.
+  review_after: 2026-12-01T03:37:56.928774+00:00
+  reviewed_at: 2026-11-01T03:37:56.928774+00:00
+  run_id: sirun_421bbd1f08e34a289a820e22235528b6
